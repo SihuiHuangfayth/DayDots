@@ -2,6 +2,14 @@
 
 A minimal native macOS desktop widget for weekly habit tracking and daily task management, built with SwiftUI, WidgetKit and App Intents.
 
+![macOS 14+](https://img.shields.io/badge/macOS-14%2B-blue) ![SwiftUI](https://img.shields.io/badge/SwiftUI-WidgetKit-orange) ![MIT](https://img.shields.io/badge/license-MIT-green)
+
+## Widget preview
+
+![Illustrative preview of Weekly Habits and Today's Tasks](docs/widget-preview.svg)
+
+*Illustrative mockup with sample data; not an actual macOS screenshot. Appearance varies with system settings.*
+
 ## Features
 
 - Interactive weekly habit grid with up to five customizable habits and six colors.
