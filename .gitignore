@@ -1,0 +1,9 @@
+.DS_Store
+__MACOSX/
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.app
+*.xcarchive
+state.json
