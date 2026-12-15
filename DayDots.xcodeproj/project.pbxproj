@@ -1,0 +1,429 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		17044AA162638AB9B3708AF4 /* DayDotsWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 58144B095FCF9F8A5945C3EC /* DayDotsWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		7899422A404919217F2D12C7 /* DayDotsWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0735379B767F75EEFF1991B1 /* DayDotsWidget.swift */; };
+		974FF63F425175ED974BD405 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E733E318B8EC45CCD358E3 /* Store.swift */; };
+		9EB9ECE226AE802026DF98F9 /* DayDotsApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5585C30A47A91470F3625C3A /* DayDotsApp.swift */; };
+		EE5D1F2214A4F87DA34ECDEC /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E733E318B8EC45CCD358E3 /* Store.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		39101761C9C5360710735E79 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 29BBC7145A9EFB25B54F41EE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 610B058EFBC4E5CCBDF67CE6;
+			remoteInfo = DayDotsWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7ACD97D7E418513699CD7F12 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				17044AA162638AB9B3708AF4 /* DayDotsWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0735379B767F75EEFF1991B1 /* DayDotsWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDotsWidget.swift; sourceTree = "<group>"; };
+		0EE2E0A91149BE1826016817 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		5585C30A47A91470F3625C3A /* DayDotsApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayDotsApp.swift; sourceTree = "<group>"; };
+		58144B095FCF9F8A5945C3EC /* DayDotsWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = DayDotsWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		606C348490E2661DFD1F632A /* DayDotsWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DayDotsWidget.entitlements; sourceTree = "<group>"; };
+		60DB075F3CF8F83CABF39538 /* DayDots.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DayDots.entitlements; sourceTree = "<group>"; };
+		84E733E318B8EC45CCD358E3 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
+		9C5097C6C68A2CD3EC08E83A /* DayDots.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DayDots.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E1212D4DE4E7F6E1B47BCCBC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		118425A6ED6A5D96EE1DFFC0 /* Widget */ = {
+			isa = PBXGroup;
+			children = (
+				606C348490E2661DFD1F632A /* DayDotsWidget.entitlements */,
+				0735379B767F75EEFF1991B1 /* DayDotsWidget.swift */,
+				0EE2E0A91149BE1826016817 /* Info.plist */,
+			);
+			path = Widget;
+			sourceTree = "<group>";
+		};
+		5AAEFAAF8A8CE94082628E63 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				60DB075F3CF8F83CABF39538 /* DayDots.entitlements */,
+				5585C30A47A91470F3625C3A /* DayDotsApp.swift */,
+				E1212D4DE4E7F6E1B47BCCBC /* Info.plist */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		7C99C966F14C9B0A7AC82937 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C5097C6C68A2CD3EC08E83A /* DayDots.app */,
+				58144B095FCF9F8A5945C3EC /* DayDotsWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		7CF1EAF2DCC090CA8AEEA0EE /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				84E733E318B8EC45CCD358E3 /* Store.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F8196267748C5BCEF7C0902D = {
+			isa = PBXGroup;
+			children = (
+				5AAEFAAF8A8CE94082628E63 /* App */,
+				7CF1EAF2DCC090CA8AEEA0EE /* Shared */,
+				118425A6ED6A5D96EE1DFFC0 /* Widget */,
+				7C99C966F14C9B0A7AC82937 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		610B058EFBC4E5CCBDF67CE6 /* DayDotsWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AEF53B6A6DD18E8E3D22527A /* Build configuration list for PBXNativeTarget "DayDotsWidget" */;
+			buildPhases = (
+				23E18E2FC0DDCFCCF20BAA81 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DayDotsWidget;
+			packageProductDependencies = (
+			);
+			productName = DayDotsWidget;
+			productReference = 58144B095FCF9F8A5945C3EC /* DayDotsWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E474649D41F919317E12BA2E /* DayDots */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 443213117CA4237C1D13A06A /* Build configuration list for PBXNativeTarget "DayDots" */;
+			buildPhases = (
+				E070742C9C5A1597B57C5348 /* Sources */,
+				7ACD97D7E418513699CD7F12 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D789727774FA7AF7ED9144B1 /* PBXTargetDependency */,
+			);
+			name = DayDots;
+			packageProductDependencies = (
+			);
+			productName = DayDots;
+			productReference = 9C5097C6C68A2CD3EC08E83A /* DayDots.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		29BBC7145A9EFB25B54F41EE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					610B058EFBC4E5CCBDF67CE6 = {
+						ProvisioningStyle = Automatic;
+					};
+					E474649D41F919317E12BA2E = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 3310B41F3C56698EE69AD28D /* Build configuration list for PBXProject "DayDots" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F8196267748C5BCEF7C0902D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 7C99C966F14C9B0A7AC82937 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E474649D41F919317E12BA2E /* DayDots */,
+				610B058EFBC4E5CCBDF67CE6 /* DayDotsWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		23E18E2FC0DDCFCCF20BAA81 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7899422A404919217F2D12C7 /* DayDotsWidget.swift in Sources */,
+				EE5D1F2214A4F87DA34ECDEC /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E070742C9C5A1597B57C5348 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9EB9ECE226AE802026DF98F9 /* DayDotsApp.swift in Sources */,
+				974FF63F425175ED974BD405 /* Store.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D789727774FA7AF7ED9144B1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 610B058EFBC4E5CCBDF67CE6 /* DayDotsWidget */;
+			targetProxy = 39101761C9C5360710735E79 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0DB31B4CDD08B0C2AE60866A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		71D89DEB2E651C0D7506F7CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/DayDots.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DayDots;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		8285CF0ECB32B699449E3621 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		93EBEB005C721DD78E690C20 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widget/DayDotsWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DayDots.Widget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		9F053D38D733166BE409A8AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Widget/DayDotsWidget.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Widget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DayDots.Widget;
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		BFD15CCFD48F42BFD6DB7E43 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = App/DayDots.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.DayDots;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3310B41F3C56698EE69AD28D /* Build configuration list for PBXProject "DayDots" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8285CF0ECB32B699449E3621 /* Debug */,
+				0DB31B4CDD08B0C2AE60866A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		443213117CA4237C1D13A06A /* Build configuration list for PBXNativeTarget "DayDots" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71D89DEB2E651C0D7506F7CA /* Debug */,
+				BFD15CCFD48F42BFD6DB7E43 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		AEF53B6A6DD18E8E3D22527A /* Build configuration list for PBXNativeTarget "DayDotsWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9F053D38D733166BE409A8AD /* Debug */,
+				93EBEB005C721DD78E690C20 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 29BBC7145A9EFB25B54F41EE /* Project object */;
+}

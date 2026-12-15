@@ -1,0 +1,48 @@
+name: DayDots
+options:
+  deploymentTarget:
+    macOS: '14.0'
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    CODE_SIGN_STYLE: Automatic
+targets:
+  DayDots:
+    type: application
+    platform: macOS
+    sources: [App, Shared]
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleURLTypes:
+          - CFBundleURLSchemes: [daydots]
+    entitlements:
+      path: App/DayDots.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.application-groups: [YOUR_TEAM_ID.com.example.DayDots]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.DayDots
+    dependencies:
+      - target: DayDotsWidget
+        embed: true
+  DayDotsWidget:
+    type: app-extension
+    platform: macOS
+    sources: [Widget, Shared]
+    info:
+      path: Widget/Info.plist
+      properties:
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widget/DayDotsWidget.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.application-groups: [YOUR_TEAM_ID.com.example.DayDots]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.DayDots.Widget
+        SKIP_INSTALL: YES
+        APPLICATION_EXTENSION_API_ONLY: YES
